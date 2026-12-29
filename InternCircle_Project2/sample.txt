@@ -1,0 +1,5 @@
+Python is easy to learn.
+Python is a powerful programming language.
+I love Python.
+Python makes programming easy.
+Learning Python is fun.
